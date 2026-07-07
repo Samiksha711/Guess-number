@@ -5,35 +5,6 @@ A simple and interactive number guessing game built using **HTML**, **CSS**, and
 The game randomly generates a secret number between **1 and 20**, and the player has to guess it. The score decreases with each incorrect guess, and the highest score achieved is stored during the session.
 
 ---
-
-## 📸 Preview
-
-> Add your project screenshots here.
-
-Example:
-
-```
-Guess-My-Number/
-│
-├── screenshots/
-│   ├── home.png
-│   ├── win.png
-│   └── lose.png
-```
-
-Then display them like this:
-
-```markdown
-## Home Screen
-![Home](home.png)
-
-## Winning Screen
-![Winning](win.png)
-
-## Losing Screen
-![Losing](lose.png)
-```
-
 ---
 
 ## 🚀 Features

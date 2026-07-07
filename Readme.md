@@ -25,13 +25,13 @@ Then display them like this:
 
 ```markdown
 ## Home Screen
-![Home](screenshots/home.png)
+![Home](home.png)
 
 ## Winning Screen
-![Winning](screenshots/win.png)
+![Winning](win.png)
 
 ## Losing Screen
-![Losing](screenshots/lose.png)
+![Losing](lose.png)
 ```
 
 ---
